@@ -1,0 +1,39 @@
+{
+  "url": "https://example.com/your-test-survey",
+  "runs": 3,
+  "headless": true,
+  "slow_mo_ms": 0,
+  "delay_between_runs_ms": 700,
+  "default_timeout_ms": 10000,
+  "navigation_timeout_ms": 20000,
+  "post_submit_wait_ms": 1200,
+  "screenshot_on_error": true,
+  "screenshot_dir": "artifacts",
+  "submit_selector": "button[type='submit']",
+  "steps": [
+    {
+      "action": "fill",
+      "selector": "input[name='name']",
+      "value": "{{full_name}}"
+    },
+    {
+      "action": "fill",
+      "selector": "input[name='email']",
+      "value": "{{email}}"
+    },
+    {
+      "action": "radio",
+      "selector": "input[name='satisfaction']",
+      "value": "5"
+    },
+    {
+      "action": "check",
+      "selector": "input[name='consent']"
+    },
+    {
+      "action": "fill",
+      "selector": "textarea[name='comments']",
+      "value": "{{comment}}"
+    }
+  ]
+}

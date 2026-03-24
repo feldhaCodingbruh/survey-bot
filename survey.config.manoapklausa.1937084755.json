@@ -1,0 +1,1279 @@
+{
+  "url": "https://manoapklausa.lt/tk/1937084755/",
+  "personas_file": "survey.personas.lt.json",
+  "runs": 1,
+  "headless": false,
+  "slow_mo_ms": 60,
+  "delay_between_runs_ms": 500,
+  "default_timeout_ms": 12000,
+  "navigation_timeout_ms": 30000,
+  "post_submit_wait_ms": 1000,
+  "screenshot_on_error": true,
+  "screenshot_dir": "artifacts",
+  "skip_submit": true,
+  "steps": [
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq1']:visible",
+      "value": "{{q01_age}}",
+      "value_map": {
+        "18?24": "1",
+        "25?34": "2",
+        "35?44": "3",
+        "45?54": "4",
+        "55+": "5",
+        "18-24": "1",
+        "25-34": "2",
+        "35-44": "3",
+        "45-54": "4"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq2']:visible",
+      "value": "{{q02_gender}}",
+      "value_map": {
+        "Vyras": "1",
+        "Moteris": "2",
+        "Kita": "3",
+        "Nenoriu nurodyti": "4"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq3']:visible",
+      "value": "{{q03_location}}",
+      "value_map": {
+        "Vilnius": "1",
+        "Kaunas": "2",
+        "Klaip?da": "3",
+        "Klaipeda": "3",
+        "?iauliai": "4",
+        "Siauliai": "4",
+        "Kitas didmiestis": "5",
+        "Ma?as miestas/kaimas": "6",
+        "Mazas miestas/kaimas": "6"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq4']:visible",
+      "value": "{{q04_education}}",
+      "value_map": {
+        "Vidurinis": "1",
+        "Profesinis": "2",
+        "Bakalauras": "3",
+        "Magistras": "4",
+        "Daktaro": "5",
+        "Kita": "6"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq5']:visible",
+      "value": "{{q05_job}}",
+      "value_map": {
+        "Studentas": "1",
+        "Dirbantis": "2",
+        "Verslininkas": "3",
+        "Pensininkas": "4",
+        "Bedarbis": "5",
+        "Nam? ?eiminink?": "6",
+        "Namu seimininke": "6"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq6']:visible",
+      "value": "{{q06_income}}",
+      "value_map": {
+        "<800 ?": "1",
+        "800?1500 ?": "2",
+        "800-1500 ?": "2",
+        "1500?2500 ?": "3",
+        "1500-2500 ?": "3",
+        ">2500 ?": "4"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq7']:visible",
+      "value": "{{q07_interest_scale}}",
+      "value_map": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "fill",
+      "selector": "textarea[name='in_answ8']:visible",
+      "value": "{{q08_hours_news}}",
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq9']:visible",
+      "value": "{{q09_children}}",
+      "value_map": {
+        "Taip": "1",
+        "Ne": "2"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq10']:visible",
+      "value": "{{q10_lt_news}}",
+      "value_map": {
+        "Taip": "1",
+        "Ne": "2",
+        "Daugiausia": "3"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq11']:visible",
+      "value": "{{q11_device}}",
+      "value_map": {
+        "Telefonas": "1",
+        "Kompiuteris": "2",
+        "Plan?et?": "3",
+        "Plansete": "3",
+        "TV": "4"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq12']:visible",
+      "value": "{{q12_satisfaction_scale}}",
+      "value_map": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq13']:visible",
+      "value": "{{q13_source}}",
+      "value_map": {
+        "Delfi": "1",
+        "15min": "2",
+        "LRT": "3",
+        "Facebook/Instagram": "4",
+        "TV3": "5",
+        "Kitas": "6"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq14']:visible",
+      "value": "{{q14_paying}}",
+      "value_map": {
+        "Taip, prenumerata": "1",
+        "Ne": "2"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq15']:visible",
+      "value": "{{q15_anonymous}}",
+      "value_map": {
+        "Taip": "1",
+        "Ne": "2"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq16']:visible",
+      "value": "{{q16_frequency}}",
+      "value_map": {
+        "Kas valand?": "1",
+        "Kas valanda": "1",
+        "Kasdien": "2",
+        "3?5 k./sav.": "3",
+        "3-5 k./sav.": "3",
+        "Retai": "4"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "check_values_mapped",
+      "selector_template": "input[name='qq17'][value='{{value}}']:visible",
+      "values": "{{q17_topics}}",
+      "value_map": {
+        "Politika": "1",
+        "Ekonomika": "2",
+        "Sportas": "3",
+        "Sveikata": "4",
+        "Technologijos": "5",
+        "Kult?ra": "6",
+        "Kultura": "6",
+        "Oras": "7",
+        "Lokalios": "8",
+        "Pramogos": "9"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq18']:visible",
+      "value": "{{q18_format}}",
+      "value_map": {
+        "Trumpi straipsniai": "1",
+        "Video reporta?ai": "2",
+        "Video reportazai": "2",
+        "Ilgos analiz?s": "3",
+        "Ilgos analizes": "3",
+        "Infografikos": "4",
+        "Podcastai": "5"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq19']:visible",
+      "value": "{{q19_personal_feed_scale}}",
+      "value_map": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq20']:visible",
+      "value": "{{q20_ai_summaries}}",
+      "value_map": {
+        "Taip": "1",
+        "Ne": "2",
+        "Tik ilguose": "3"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq21']:visible",
+      "value": "{{q21_comments}}",
+      "value_map": {
+        "Taip su moderavimu": "1",
+        "Ne": "2",
+        "Taip be cenz?ros": "3",
+        "Taip be cenzuros": "3"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq22']:visible",
+      "value": "{{q22_pwa_scale}}",
+      "value_map": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq23']:visible",
+      "value": "{{q23_ads}}",
+      "value_map": {
+        "Taip daug": "1",
+        "Tik kelias": "2",
+        "Tik be reklam? u? mokest?": "3",
+        "Tik be reklamu uz mokesti": "3"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq24']:visible",
+      "value": "{{q24_pay_299}}",
+      "value_map": {
+        "Taip": "1",
+        "Ne": "2",
+        "Galb?t": "3",
+        "Galbut": "3"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq25']:visible",
+      "value": "{{q25_design_priority}}",
+      "value_map": {
+        "?varus": "1",
+        "Svarus": "1",
+        "Tamsus re?imas": "2",
+        "Tamsus rezimas": "2",
+        "Greitas": "3",
+        "Intuityvus meniu": "4"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq26']:visible",
+      "value": "{{q26_push}}",
+      "value_map": {
+        "Taip": "1",
+        "Ne": "2"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq27']:visible",
+      "value": "{{q27_live}}",
+      "value_map": {
+        "Taip": "1",
+        "Ne": "2"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq28']:visible",
+      "value": "{{q28_speed}}",
+      "value_map": {
+        "<2 sek. ?krovimas": "1",
+        "<2 sek. ikrovimas": "1",
+        "Nesvarbu": "2"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq29']:visible",
+      "value": "{{q29_social_login}}",
+      "value_map": {
+        "Taip": "1",
+        "Ne": "2"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "select",
+      "selector": "#h1719929_1:visible",
+      "value": "{{q30_rank_greitis}}",
+      "force": true
+    },
+    {
+      "action": "select",
+      "selector": "#h1719929_2:visible",
+      "value": "{{q30_rank_temos}}",
+      "force": true
+    },
+    {
+      "action": "select",
+      "selector": "#h1719929_3:visible",
+      "value": "{{q30_rank_video}}",
+      "force": true
+    },
+    {
+      "action": "select",
+      "selector": "#h1719929_4:visible",
+      "value": "{{q30_rank_komentarai}}",
+      "force": true
+    },
+    {
+      "action": "select",
+      "selector": "#h1719929_5:visible",
+      "value": "{{q30_rank_personalizacija}}",
+      "force": true
+    },
+    {
+      "action": "select",
+      "selector": "#h1719929_6:visible",
+      "value": "{{q30_rank_dizainas}}",
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "fill",
+      "selector": "textarea[name='in_answ31']:visible",
+      "value": "{{q31_ecology_open}}",
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "fill",
+      "selector": "textarea[name='in_answ32']:visible",
+      "value": "{{q32_factcheck_open}}",
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "fill",
+      "selector": "textarea[name='in_answ33']:visible",
+      "value": "{{q33_voting_open}}",
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "fill",
+      "selector": "textarea[name='in_answ34']:visible",
+      "value": "{{q34_authors_open}}",
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "fill",
+      "selector": "textarea[name='in_answ35']:visible",
+      "value": "{{q35_telegram_open}}",
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "fill",
+      "selector": "textarea[name='in_answ36']:visible",
+      "value": "{{q36_language_open}}",
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq37']:visible",
+      "value": "{{q37_family_section}}",
+      "value_map": {
+        "Taip": "1",
+        "Ne": "2"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq38']:visible",
+      "value": "{{q38_ads_per_page}}",
+      "value_map": {
+        "0": "1",
+        "1?2": "2",
+        "1-2": "2",
+        "3+": "3"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq39']:visible",
+      "value": "{{q39_dark_mode}}",
+      "value_map": {
+        "Taip": "1",
+        "Ne": "2"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq40']:visible",
+      "value": "{{q40_read_time}}",
+      "value_map": {
+        "Taip": "1",
+        "Ne": "2"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "fill",
+      "selector": "textarea[name='in_answ41']:visible",
+      "value": "{{q41_missing_open}}",
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "fill",
+      "selector": "textarea[name='in_answ42']:visible",
+      "value": "{{q42_competitors_open}}",
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "check_values_mapped",
+      "selector_template": "input[name='qq43'][value='{{value}}']:visible",
+      "values": "{{q43_palette}}",
+      "value_map": {
+        "Raudona-m?lyna": "1",
+        "Raudona-melyna": "1",
+        "Minimalistin?": "2",
+        "Minimalistine": "2",
+        "Ry?ki": "3",
+        "Ryski": "3"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq44']:visible",
+      "value": "{{q44_share}}",
+      "value_map": {
+        "Taip": "1",
+        "Ne": "2"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "fill",
+      "selector": "textarea[name='in_answ45']:visible",
+      "value": "{{q45_name_ideas}}",
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq46']:visible",
+      "value": "{{q46_recommend_score}}",
+      "value_map": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "radio_mapped",
+      "selector": "input[name='qq47']:visible",
+      "value": "{{q47_beta}}",
+      "value_map": {
+        "Taip": "1",
+        "Ne": "2"
+      },
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "fill",
+      "selector": "textarea[name='in_answ48']:visible",
+      "value": "{{q48_email}}",
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "fill",
+      "selector": "textarea[name='in_answ49']:visible",
+      "value": "{{q49_extra_open}}",
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "wait",
+      "ms": 450
+    },
+    {
+      "action": "fill",
+      "selector": "textarea[name='in_answ50']:visible",
+      "value": "{{q50_comments_open}}",
+      "force": true
+    },
+    {
+      "action": "wait",
+      "ms": 120
+    },
+    {
+      "action": "click",
+      "selector": ".fa_btns .fa_cont:visible",
+      "force": true,
+      "timeout_ms": 15000
+    }
+  ],
+  "run_all_personas_once": true
+}
